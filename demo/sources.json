@@ -1,0 +1,23 @@
+{
+  "sources": [
+    {
+      "name": "kraken:BTCUSD",
+      "url": "https://api.kraken.com/0/public/Ticker?pair=XBTUSD",
+      "symbol": "BTC-USD",
+      "cadence_s": 20
+    },
+    {
+      "name": "kraken:ETHUSD",
+      "url": "https://api.kraken.com/0/public/Ticker?pair=ETHUSD",
+      "symbol": "ETH-USD",
+      "cadence_s": 20
+    },
+    {
+      "name": "kraken:SOLUSD",
+      "url": "https://api.kraken.com/0/public/Ticker?pair=SOLUSD",
+      "symbol": "SOL-USD",
+      "cadence_s": 20
+    }
+  ],
+  "windows": []
+}
